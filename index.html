@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A professional portfolio website showcasing web development projects and skills.">
+    <title>My Portfolio - Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header role="banner" class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">My Portfolio</h1>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav role="navigation" aria-label="Main navigation" id="navMenu" class="nav-menu">
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Welcome to My Portfolio</h2>
+                <p>I'm a passionate web developer crafting beautiful and functional digital experiences.</p>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-me">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>
+                    I'm a front-end developer with a passion for creating responsive, accessible, and user-friendly websites. 
+                    I specialize in HTML, CSS, and JavaScript, and I'm committed to following web standards and best practices. 
+                    With experience in web development and a keen eye for design, I create digital solutions that are both 
+                    beautiful and functional.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="filter-buttons" role="group" aria-label="Project filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card" data-category="web">
+                        <figure>
+                            <img src="https://via.placeholder.com/300x200?text=Project+1" alt="E-commerce website project displaying product listings and shopping cart functionality">
+                            <figcaption>E-commerce Website</figcaption>
+                        </figure>
+                        <h3>E-commerce Website</h3>
+                        <p>A fully functional e-commerce platform built with HTML, CSS, and JavaScript. Features include product filtering, shopping cart, and checkout functionality.</p>
+                        <button class="view-btn" data-project="1" aria-label="View E-commerce Website project details">View Project</button>
+                    </article>
+
+                    <article class="project-card" data-category="design">
+                        <figure>
+                            <img src="https://via.placeholder.com/300x200?text=Project+2" alt="Portfolio website design showcasing personal projects and testimonials">
+                            <figcaption>Portfolio Website Design</figcaption>
+                        </figure>
+                        <h3>Portfolio Website Design</h3>
+                        <p>A modern portfolio website with a clean, minimalist design. Includes smooth scrolling navigation and responsive layout for all devices.</p>
+                        <button class="view-btn" data-project="2" aria-label="View Portfolio Website Design project details">View Project</button>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <figure>
+                            <img src="https://via.placeholder.com/300x200?text=Project+3" alt="Weather application showing real-time weather data and forecasts">
+                            <figcaption>Weather Application</figcaption>
+                        </figure>
+                        <h3>Weather Application</h3>
+                        <p>A responsive weather app that fetches real-time data and displays forecasts. Built with vanilla JavaScript and modern CSS techniques.</p>
+                        <button class="view-btn" data-project="3" aria-label="View Weather Application project details">View Project</button>
+                    </article>
+
+                    <article class="project-card" data-category="design">
+                        <figure>
+                            <img src="https://via.placeholder.com/300x200?text=Project+4" alt="Blog website design with article listings and reading interface">
+                            <figcaption>Blog Website</figcaption>
+                        </figure>
+                        <h3>Blog Website</h3>
+                        <p>A beautiful blog platform with a responsive grid layout. Features include article filtering, dark mode toggle, and optimized reading experience.</p>
+                        <button class="view-btn" data-project="4" aria-label="View Blog Website project details">View Project</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <h3>HTML5</h3>
+                        <p>Semantic markup, accessibility, and SEO optimization</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>CSS3</h3>
+                        <p>Responsive design, flexbox, grid, and animations</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>JavaScript</h3>
+                        <p>DOM manipulation, event handling, and ES6+ features</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first approach and cross-browser compatibility</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Web Accessibility</h3>
+                        <p>WCAG standards, ARIA roles, and inclusive design</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Git & Version Control</h3>
+                        <p>GitHub, branching, and collaborative development</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required aria-required="true" aria-describedby="nameError">
+                        <span id="nameError" class="error-message" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required aria-required="true" aria-describedby="emailError">
+                        <span id="emailError" class="error-message" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="messageError"></textarea>
+                        <span id="messageError" class="error-message" role="alert"></span>
+                    </div>
+
+                    <button type="submit" class="submit-btn" aria-label="Send contact form">Send Message</button>
+                    <span id="formMessage" class="form-message" role="status" aria-live="polite"></span>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo" class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Visit my GitHub profile">GitHub</a>
+                <a href="#" aria-label="Visit my LinkedIn profile">LinkedIn</a>
+                <a href="#" aria-label="Visit my Twitter profile">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="modal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal" aria-label="Close project details modal">&times;</button>
+            <img id="modalImage" src="" alt="">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
