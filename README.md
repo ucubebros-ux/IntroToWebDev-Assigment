@@ -6,60 +6,6 @@ A professional, responsive, and accessible portfolio website showcasing web deve
 
 This portfolio website is built with modern web technologies and best practices, demonstrating expertise in front-end development.
 
-## Grading Criteria Compliance
-
-### ✅ (5pts) HTML Structure
-
-- Semantic HTML markup with proper document structure
-- HTML5 elements: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`
-- Proper heading hierarchy (h1, h2, h3)
-- Meta tags for viewport and description (SEO optimized)
-
-### ✅ (3pts) Accessibility Features
-
-- **Alt text** on all images: Descriptive alt attributes for project images and placeholders
-- **ARIA attributes**: role="banner", role="navigation", role="contentinfo", aria-label, aria-expanded, aria-hidden, aria-describedby, aria-live, aria-required
-- **Semantic labels**: Proper form labels with associated inputs
-- **Keyboard navigation**: Fully accessible via keyboard (Tab, Enter, Escape)
-- **Skip link**: "Skip to main content" functionality for screen reader users
-- **Color contrast**: WCAG AA compliant color combinations
-
-### ✅ (5pts) CSS Styling
-
-- Professional, modern design with consistent color scheme
-- Complete styling of all sections and components
-- Flexbox and CSS Grid layouts
-- CSS animations and transitions
-- Typography hierarchy with appropriate font sizes and weights
-- Hover effects and interactive states
-- Professional color variables using CSS custom properties
-
-### ✅ (5pts) JavaScript Interactivity
-
-1. **Hamburger Menu**: Mobile-friendly navigation toggle with smooth animation
-2. **Smooth Scrolling**: Enhanced smooth scroll to sections with fixed header consideration
-3. **Project Filtering**: Filter projects by category (All, Web, Design)
-4. **Modal/Lightbox**: Click projects to see detailed information in a modal dialog
-5. **Form Validation**: Real-time validation with error messages for contact form
-   - Name field validation
-   - Email format validation
-   - Message length validation
-   - Success/error feedback
-6. **Keyboard Navigation**: Close modal with Escape key, Tab navigation
-
-### ✅ (2pts) Responsive Design
-
-- Mobile-first approach with media queries at:
-  - 768px (tablet)
-  - 480px (mobile)
-  - 1920px+ (large screens)
-- Responsive navigation (hamburger menu on mobile)
-- Flexible grid layouts
-- Responsive images with proper aspect ratios
-- Touch-friendly button sizes
-- Dark mode support with `prefers-color-scheme`
-- Respects `prefers-reduced-motion` for accessibility
-
 ## File Structure
 
 ```
